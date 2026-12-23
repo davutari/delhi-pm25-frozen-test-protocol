@@ -31,5 +31,6 @@ hypothesis, score, input or decision rule.
    days up to 16 December. The CAMS forecasts retrieved on the same day, which the chain does not use, reach
    00:00 UTC on 20 December. No retrieved file holds data of a later time, so none reaches the window.
 
-The code repository to which the protocol refers is not public yet. The commit that adds the protocol there, and so
-freezes the code, is `e48c34a0bc4fe1b508a51a1f4bd6201c822fcbaa` of 22 December 2026, 18:22 UTC.
+The code repository to which the protocol refers, https://github.com/davutari/delhi-pm25-probabilistic-forecasts, has
+been public since 23 December 2026, 16:03 UTC. The commit that adds the protocol there, and so freezes the code, is
+`e48c34a0bc4fe1b508a51a1f4bd6201c822fcbaa` of 22 December 2026, 18:22 UTC.
